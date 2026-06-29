@@ -1,0 +1,23 @@
+import React from 'react';
+
+export const RetryIcon: React.FC<{ className?: string }> = ({
+	className = '',
+}) => {
+	return (
+		<svg
+			xmlns='http://www.w3.org/2000/svg'
+			width='18'
+			height='18'
+			viewBox='0 0 18 18'
+			fill='none'
+		>
+			<path
+				d='M16.5 7.5C16.5 7.5 14.9963 5.45116 13.7746 4.22868C12.553 3.0062 10.8648 2.25 9 2.25C5.27208 2.25 2.25 5.27208 2.25 9C2.25 12.7279 5.27208 15.75 9 15.75C12.0773 15.75 14.6737 13.6907 15.4862 10.875M16.5 7.5V3M16.5 7.5H12'
+				stroke='#915314'
+				stroke-width='1.3'
+				stroke-linecap='round'
+				stroke-linejoin='round'
+			/>
+		</svg>
+	);
+};
